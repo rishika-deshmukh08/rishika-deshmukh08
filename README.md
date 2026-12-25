@@ -1,150 +1,175 @@
-# 👋 Hey there! I'm Rishika Deshmukh
+ <div align="center">
 
-\<h3 align="center">Computer Science Graduate | PG-DBDA Student at C-DAC Kharghar\</h3>
+# RISHIKA DESHMUKH
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Data+Analytics+%26+Big+Data;Python+%7C+SQL+%7C+PySpark;Learning+and+Building+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Exploring+Data+Analytics+%26+Big+Data;Python+%7C+SQL+%7C+PySpark;Learning+and+Building+Every+Day)" alt="Typing SVG"> \</p>
+### DATA ENGINEERING | BIG DATA | PYTHON | SQL
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=rishika-deshmukh08&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=rishika-deshmukh08\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile views"> \</p>
+*Computer Science Graduate · PG-DBDA Student at C-DAC Kharghar*
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+with+Python+%26+SQL;Exploring+Big+Data+Technologies;Learning+PySpark+%7C+Kafka+%7C+Hadoop;Turning+Data+into+Meaningful+Insights" alt="Typing animation" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-rishika--deshmukh08-181717?style=for-the-badge&logo=github)](https://github.com/rishika-deshmukh08)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishikadeshmukh-6b608425)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikadeshmukh2708@gmail.com)
+
+</div>
 
 ---
 
-## 🧭 Explore My Profile
+## `01` / PROFILE
 
-\<p align="center">   \<a href="#about-me">About Me\</a> •   \<a href="#tech-stack">Tech Stack\</a> •   \<a href="#top-repositories">Repositories\</a> •   \<a href="#education">Education\</a> •   \<a href="#connect">Connect\</a> \</p>
+Computer Science graduate pursuing **Post Graduate Diploma in Big Data Analytics (PG-DBDA) at C-DAC, Kharghar**.
 
----
+I am developing my skills in programming, databases, data processing and Big Data technologies. My focus is on understanding how data is stored, processed and transformed into useful information through practical projects.
 
-## 👩‍💻 About Me
+<details>
+<summary><b>More about my journey</b></summary>
 
-\<details open>
-\<summary>\<b>Know more about me ✨\</b>\</summary>
-
-I'm a Computer Science graduate currently pursuing **PG-DBDA at C-DAC, Kharghar**.
-
-I am interested in Data Analytics, Big Data technologies, and building practical applications using programming and database technologies.
-
-- 🎓 PG-DBDA Student at C-DAC.
-- 💻 B.E. Computer Science Graduate.
-- 🐍 Working with Python and SQL.
-- 📊 Exploring data analytics and statistical analysis.
-- ⚡ Learning Hadoop, PySpark and Apache Kafka.
+- 🎓 PG-DBDA student at C-DAC, Kharghar.
+- 💻 B.E. in Computer Science and Engineering.
+- 🐍 Programming with Python and C.
+- 🗄️ Working with MySQL and MongoDB.
+- ⚙️ Learning Hadoop, PySpark and Apache Kafka.
 - ☁️ Exploring AWS and Cloud Computing.
-- 🚀 Building projects and improving my technical skills.
+- 📚 Continuously learning data engineering and analytics concepts.
 
-\</details>
-
----
-
-## ⚡ Tech Stack
-
-**Programming Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,c](https://skillicons.dev/icons?i=python,c)" alt="Python and C">
-\</p>
-
-**Databases and Libraries**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" alt="MySQL and MongoDB">
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas">
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy">
-\</p>
-
-**Big Data Technologies**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge\&logo=apachehadoop\&logoColor=black)" alt="Hadoop">
-&#x20; \<img src="[https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)" alt="PySpark">
-&#x20; \<img src="[https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)" alt="Kafka">
-\</p>
-
-**Cloud and Development Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,linux,git,github,vscode](https://skillicons.dev/icons?i=aws,linux,git,github,vscode)" alt="AWS, Linux, Git, GitHub and VS Code">
-\</p>
+</details>
 
 ---
 
-## 🚀 Top Repositories
+## `02` / TECHNICAL TOOLKIT
 
-Here are some of the projects I have worked on.
+<div align="center">
 
-### 1. 📊 Crime Pattern Analytics & Hotspot Explorer
+**PROGRAMMING**
 
+<img src="https://skillicons.dev/icons?i=python,c" alt="Python and C" />
 
+**DATABASES**
 
-**Technologies:** Python | Pandas | PySpark | SQL | MongoDB | Streamlit
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" />
 
-- Prepared and organized crime incident data.
-- Explored area-wise and time-wise crime patterns.
-- Used PySpark for data processing.
-- Developed a Streamlit dashboard to explore incident patterns.
+**DATA PROCESSING & BIG DATA**
 
-### 2. 🥗 FreshAlert – Food Expiry Management System
+<img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
 
+**PYTHON LIBRARIES**
 
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
 
-**Technologies:** Python | Flask | MySQL
+**CLOUD & ENVIRONMENT**
 
-- Developed a food expiry management application.
-- Implemented CRUD operations and user authentication.
-- Added search functionality.
-- Used MySQL relationships and SQL queries.
-- Classified items as Expired, Expiring Soon and Safe.
+<img src="https://skillicons.dev/icons?i=aws,linux,git,github,vscode" alt="AWS Linux Git GitHub VS Code" />
 
-### 3. 💳 Consumer Lending Risk Analytics
-
-
-
-**Focus:** Exploratory Data Analysis | Statistical Hypothesis Testing | Loan Default Analysis
-
-- Explored loan-related data to understand lending patterns.
-- Investigated potential factors associated with loan defaults.
-- Applied statistical methods and hypothesis testing.
-- Worked on data cleaning and missing-value treatment.
+</div>
 
 ---
 
-## 🎓 Education & Certification
+## `03` / FEATURED PROJECTS
 
-| Qualification         | Institution                  | Year           |
-| --------------------- | ---------------------------- | -------------- |
-| PG-DBDA               | C-DAC, Kharghar              | 2026 – Present |
-| B.E. Computer Science | Sipna College of Engineering | 2022 – 2026    |
-| CPF Certification     | Career Credentials           | 2026           |
+<div align="center">
+
+### PROJECT PORTFOLIO
+
+*Practical applications and data-focused projects*
+
+</div>
+
+<details open>
+<summary><b>01 · Crime Pattern Analytics & Hotspot Explorer</b> — Python / PySpark / Streamlit</summary>
+
+<br>
+
+**Objective**
+
+Analyze crime incidents to understand patterns across geographical areas and time periods.
+
+**Technology stack**
+
+`Python` `Pandas` `PySpark` `MongoDB` `SQL` `Streamlit`
+
+**What I worked on**
+
+- Generated, cleaned, organized and prepared crime records using Python and Pandas.
+- Processed crime records using PySpark.
+- Calculated area-wise and time-wise incident counts.
+- Developed an interactive Streamlit dashboard to explore crime trends and patterns.
+
+<div align="center">
+
+[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08/CrimePatternAnalytics)
+
+</div>
+
+</details>
+
+<details>
+<summary><b>02 · FreshAlert – Food Expiry Management System</b> — Python / Flask / MySQL</summary>
+
+<br>
+
+**Objective**
+
+Develop an application to manage food items and monitor their expiry dates.
+
+**Technology stack**
+
+`Python` `Flask` `MySQL`
+
+**What I worked on**
+
+- Developed the application as part of C-DAC PG-DBDA coursework.
+- Implemented CRUD operations, authentication and search functionality.
+- Used SQL queries and relational database concepts.
+- Implemented expiry-status classification: Expired, Expiring Soon and Safe.
+- Developed dashboard functionality to monitor food expiry status.
+
+<div align="center">
+
+[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08/FreshAlert)
+
+</div>
+
+</details>
 
 ---
 
-## 🌱 Beyond Technology
+## `04` / EDUCATION
+
+| Qualification | Institution | Duration |
+|:---|:---|:---|
+| PG-DBDA | C-DAC, Kharghar | 2026 – Present |
+| B.E. Computer Science & Engineering | Sipna College of Engineering and Technology | 2022 – 2026 |
+
+**Academic Performance:** CGPA 8.32 / 10
+
+**Certification:** Certified Python Foundations (CPF) – Career Credentials, 2026.
+
+---
+
+## `05` / BEYOND TECH
 
 - 🌿 Executive Member – Sipna Nature Club.
-- 🏆 Contributed to Ecothon, a national-level technical fest.
-- 🌳 Participated in Vruksha Sanjeevani tree distribution initiative.
+- 🏆 Contributed to organizing Ecothon, a national-level technical fest.
+- 🌳 Participated in the Vruksha Sanjeevani tree distribution program.
 
 ---
 
-## 🤝 Let's Connect!
+## `06` / LET'S CONNECT
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rishika-deshmukh08](https://github.com/rishika-deshmukh08)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="mailto\:rishikadeshmukh2708\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail">
-&#x20; \</a>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<b>💡 Learn • Build • Explore • Grow\</b>
-\</p>
+### Open to learning, collaboration and new opportunities.
 
-\<p align="center">Thanks for visiting my profile! ⭐\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishikadeshmukh-6b608425)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikadeshmukh2708@gmail.com)
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" alt="Footer">
-\</p>
+**LEARN · BUILD · PROCESS · GROW**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=110&section=footer" width="100%" alt="Footer" />
+
+</div>
