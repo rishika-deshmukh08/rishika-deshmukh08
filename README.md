@@ -233,9 +233,8 @@ flowchart LR
 ## ◈ 06 — Beyond Academics
 
 - **Executive Member** — Sipna Nature Club
-- **Ecothon** — Participated in a national-level technical fest
-- **Vruksha Sanjeevani** — Involved in a tree distribution initiative
-
+- **Ecothon** — Organised a national-level technical fest.
+- **Vruksha Sanjeevani** — Organised a tree distribution initiative.
 ---
 
 <a id="connect"></a>
