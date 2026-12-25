@@ -1,175 +1,188 @@
- <div align="center">
+# ⚡ RISHIKA DESHMUKH
 
-# RISHIKA DESHMUKH
+### ASPIRING DATA ENGINEER | BIG DATA | CLOUD TECHNOLOGIES
 
-### DATA ENGINEERING | BIG DATA | PYTHON | SQL
+**PG-DBDA @ C-DAC Kharghar · Computer Science Graduate**
 
-*Computer Science Graduate · PG-DBDA Student at C-DAC Kharghar*
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=Aspiring+Data+Engineer;Big+Data+%7C+Cloud+%7C+Data+Processing;Python+%7C+SQL+%7C+PySpark+%7C+Kafka;Building+Practical+Data+Solutions)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+with+Python+%26+SQL;Exploring+Big+Data+Technologies;Learning+PySpark+%7C+Kafka+%7C+Hadoop;Turning+Data+into+Meaningful+Insights" alt="Typing animation" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-rishika--deshmukh08-181717?style=for-the-badge&logo=github)](https://github.com/rishika-deshmukh08)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github)](https://github.com/rishika-deshmukh08)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishikadeshmukh-6b608425)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikadeshmukh2708@gmail.com)
 
-</div>
-
 ---
 
-## `01` / PROFILE
+## ◈ WHO AM I?
 
-Computer Science graduate pursuing **Post Graduate Diploma in Big Data Analytics (PG-DBDA) at C-DAC, Kharghar**.
+I am a Computer Science graduate pursuing **Post Graduate Diploma in Big Data Analytics (PG-DBDA) at C-DAC, Kharghar**, with a strong interest in Data Engineering and Big Data technologies.
 
-I am developing my skills in programming, databases, data processing and Big Data technologies. My focus is on understanding how data is stored, processed and transformed into useful information through practical projects.
+My technical foundation includes programming, relational and NoSQL databases, distributed data processing, cloud computing and data analytics.
+
+I enjoy working with data systems, understanding how data moves through pipelines, and building practical applications that solve real-world problems.
 
 <details>
-<summary><b>More about my journey</b></summary>
+<summary><b>✦ More about me</b></summary>
 
-- 🎓 PG-DBDA student at C-DAC, Kharghar.
-- 💻 B.E. in Computer Science and Engineering.
-- 🐍 Programming with Python and C.
-- 🗄️ Working with MySQL and MongoDB.
-- ⚙️ Learning Hadoop, PySpark and Apache Kafka.
-- ☁️ Exploring AWS and Cloud Computing.
-- 📚 Continuously learning data engineering and analytics concepts.
+- 🎓 PG-DBDA – C-DAC, Kharghar.
+- 💻 B.E. Computer Science – CGPA 8.32/10.
+- 🐍 Programming: Python and C.
+- 🗄️ Databases: MySQL and MongoDB.
+- ⚙️ Big Data: Hadoop, PySpark and Apache Kafka.
+- ☁️ Cloud: AWS and Cloud Computing.
+- 📊 Data libraries: Pandas and NumPy.
+- 🚀 Career interest: Data Engineering and Big Data.
 
 </details>
 
 ---
 
-## `02` / TECHNICAL TOOLKIT
+## ◈ TECHNOLOGY STACK
 
-<div align="center">
+### Programming & Data Analysis
 
-**PROGRAMMING**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=python,c" alt="Python and C" />
+### Big Data & Distributed Processing
 
-**DATABASES**
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL and MongoDB" />
+### Databases
 
-**DATA PROCESSING & BIG DATA**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-<img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+### Cloud & Development Environment
 
-**PYTHON LIBRARIES**
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-
-**CLOUD & ENVIRONMENT**
-
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github,vscode" alt="AWS Linux Git GitHub VS Code" />
-
-</div>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## `03` / FEATURED PROJECTS
+## ◈ DATA ENGINEERING WORKFLOW
 
-<div align="center">
+```mermaid
+flowchart LR
+    A["DATA SOURCES"] --> B["DATA INGESTION"]
+    B --> C["DATA PROCESSING"]
+    C --> D["DATA STORAGE"]
+    D --> E["ANALYTICS"]
+    
+    A1["Structured / NoSQL"] --> A
+    B1["Kafka"] --> B
+    C1["Hadoop / PySpark"] --> C
+    D1["MySQL / MongoDB / AWS"] --> D
+    E1["Python / Pandas"] --> E
 
-### PROJECT PORTFOLIO
+    classDef source fill:#123B55,color:#fff,stroke:#38BDF8
+    classDef process fill:#164E63,color:#fff,stroke:#22D3EE
+    classDef storage fill:#3B315F,color:#fff,stroke:#A78BFA
+    classDef analytics fill:#14532D,color:#fff,stroke:#4ADE80
 
-*Practical applications and data-focused projects*
+    class A,A1 source
+    class B,B1,C,C1 process
+    class D,D1 storage
+    class E,E1 analytics
+```
 
-</div>
+---
 
-<details open>
-<summary><b>01 · Crime Pattern Analytics & Hotspot Explorer</b> — Python / PySpark / Streamlit</summary>
+## ◈ FEATURED REPOSITORIES
 
-<br>
+**01 — CRIME PATTERN ANALYTICS & HOTSPOT EXPLORER**
 
-**Objective**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-Analyze crime incidents to understand patterns across geographical areas and time periods.
-
-**Technology stack**
-
-`Python` `Pandas` `PySpark` `MongoDB` `SQL` `Streamlit`
-
-**What I worked on**
-
-- Generated, cleaned, organized and prepared crime records using Python and Pandas.
-- Processed crime records using PySpark.
-- Calculated area-wise and time-wise incident counts.
-- Developed an interactive Streamlit dashboard to explore crime trends and patterns.
-
-<div align="center">
-
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08/CrimePatternAnalytics)
-
-</div>
-
-</details>
+An analytics project focused on exploring crime incident patterns across geographical areas and time periods.
 
 <details>
-<summary><b>02 · FreshAlert – Food Expiry Management System</b> — Python / Flask / MySQL</summary>
+<summary><b>Explore project details ↗</b></summary>
 
-<br>
+- Data preparation and processing using Python and Pandas.
+- Distributed processing using PySpark.
+- Storage and database operations using SQL and MongoDB.
+- Area-wise and time-wise incident pattern analysis.
+- Interactive Streamlit dashboard.
 
-**Objective**
-
-Develop an application to manage food items and monitor their expiry dates.
-
-**Technology stack**
-
-`Python` `Flask` `MySQL`
-
-**What I worked on**
-
-- Developed the application as part of C-DAC PG-DBDA coursework.
-- Implemented CRUD operations, authentication and search functionality.
-- Used SQL queries and relational database concepts.
-- Implemented expiry-status classification: Expired, Expiring Soon and Safe.
-- Developed dashboard functionality to monitor food expiry status.
-
-<div align="center">
-
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08/FreshAlert)
-
-</div>
+**Repository:** [CrimePatternAnalytics](https://github.com/rishika-deshmukh08/CrimePatternAnalytics)
 
 </details>
 
+[![Explore Crime Pattern Analytics](https://img.shields.io/badge/OPEN_PROJECT-00A6FB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08/CrimePatternAnalytics)
+
 ---
 
-## `04` / EDUCATION
+**02 — FRESHALERT | FOOD EXPIRY MANAGEMENT SYSTEM**
 
-| Qualification | Institution | Duration |
-|:---|:---|:---|
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+A web application developed to manage food items and monitor their expiry status.
+
+<details>
+<summary><b>Explore project details ↗</b></summary>
+
+- CRUD operations for food items.
+- User authentication and search functionality.
+- MySQL relational database implementation.
+- Expiry classification: Expired, Expiring Soon and Safe.
+- Flask-based application development.
+
+**Repository:** [FreshAlert](https://github.com/rishika-deshmukh08/FreshAlert)
+
+</details>
+
+[![Explore FreshAlert](https://img.shields.io/badge/OPEN_PROJECT-00A6FB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08/FreshAlert)
+
+---
+
+## ◈ EDUCATION & CREDENTIALS
+
+| Qualification | Institution | Year |
+|---|---|---|
 | PG-DBDA | C-DAC, Kharghar | 2026 – Present |
-| B.E. Computer Science & Engineering | Sipna College of Engineering and Technology | 2022 – 2026 |
+| B.E. Computer Science | Sipna College of Engineering & Technology | 2022 – 2026 |
+| CPF Certification | Career Credentials | 2026 |
 
-**Academic Performance:** CGPA 8.32 / 10
-
-**Certification:** Certified Python Foundations (CPF) – Career Credentials, 2026.
+**B.E. CGPA:** 8.32 / 10
 
 ---
 
-## `05` / BEYOND TECH
+## ◈ LEADERSHIP & ACTIVITIES
 
 - 🌿 Executive Member – Sipna Nature Club.
-- 🏆 Contributed to organizing Ecothon, a national-level technical fest.
-- 🌳 Participated in the Vruksha Sanjeevani tree distribution program.
+- 🏆 Ecothon – National-level technical fest.
+- 🌳 Vruksha Sanjeevani – Tree distribution initiative.
 
 ---
 
-## `06` / LET'S CONNECT
+## ◈ LET'S CONNECT
+
+**Interested in Data Engineering, Big Data, Cloud Technologies and meaningful technical collaborations.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/rishika-deshmukh08)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rishikadeshmukh-6b608425)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikadeshmukh2708@gmail.com)
+
+---
 
 <div align="center">
 
-### Open to learning, collaboration and new opportunities.
+### `LEARN → BUILD → PROCESS → INNOVATE`
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishika-deshmukh08)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishikadeshmukh-6b608425)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikadeshmukh2708@gmail.com)
+*Thanks for visiting my profile.*
 
-**LEARN · BUILD · PROCESS · GROW**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:075985,100:0EA5E9&height=110&section=footer" width="100%" alt="Footer" />
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=120&section=footer)
 
 </div>
