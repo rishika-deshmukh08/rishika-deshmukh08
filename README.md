@@ -1,201 +1,146 @@
+<div align="center">⚡ RISHIKA DESHMUKH
+ASPIRING DATA ENGINEER
+BIG DATA ENGINEERING · CLOUD · DATA PROCESSING · ANALYTICS
+
+PG-DBDA Student at C-DAC Kharghar · Computer Science Graduate
 
 
-# ⚡ RISHIKA DESHMUKH
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Engineer;Building+with+Python+and+SQL;Big+Data+%7C+Kafka+%7C+PySpark;Turning+data+into+useful+insights" alt="Animated introduction" /></div><div align="center">👩‍💻 ABOUT	⚙️ SKILLS	🚀 PROJECTS	🔄 WORKFLOW	🎓 EDUCATION
+</div>👩‍💻 ABOUT ME
+I'm a Computer Science graduate pursuing PG-DBDA at C-DAC Kharghar, interested in Data Engineering, Big Data technologies and cloud-based data solutions.
 
-### ASPIRING DATA ENGINEER
+My focus is on understanding data processing, database systems and building practical applications using different technologies.
+<details>
+<summary><b>＋ More about me</b></summary>- 🎓 PG-DBDA – C-DAC Kharghar
+- 💻 B.E. Computer Science
+- ⚙️ Hadoop, PySpark and Apache Kafka
+- ☁️ AWS and Cloud Computing
+- 🗄️ MySQL and MongoDB
+- 🚀 Practical projects in data analytics and data management
+</details>⚙️ TECHNOLOGY EXPLORER
+Choose a category to expand the technologies and tools.
+<details>
+<summary>🐍 <b>Programming</b></summary>
+<br>
 
-**BIG DATA · DATA PROCESSING · CLOUD · PYTHON · SQL**
+</details><details>
+<summary>⚡ <b>Big Data Technologies</b></summary>
+<br>
 
-\<p align="center">
-&#x20; PG-DBDA Student at C-DAC Kharghar | Computer Science Graduate
-\</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/rishika-deshmukh08](https://github.com/rishika-deshmukh08)">GitHub Profile\</a> ·
-&#x20; \<a href="mailto\:rishikadeshmukh2708\@gmail.com">Email Me\</a>
-\</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Aspiring+Data+Engineer;Big+Data+%7C+Cloud+Technologies;Python+%7C+SQL+%7C+PySpark;Turning+Data+Into+Meaningful+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Data+Engineer;Big+Data+%7C+Cloud+Technologies;Python+%7C+SQL+%7C+PySpark;Turning+Data+Into+Meaningful+Insights)" alt="Typing animation" />
-\</p>
+</details><details>
+<summary>🗄️ <b>Databases</b></summary>
+<br>
 
----
+</details><details>
+<summary>☁️ <b>Cloud & Development</b></summary>
+<br>
 
-## 👩‍💻 About Me
 
-I'm a Computer Science graduate currently pursuing **PG-DBDA at C-DAC Kharghar**, with an interest in Data Engineering, Big Data technologies, and data-driven applications.
 
-I enjoy working with data processing technologies, databases, and Python to build practical projects and understand how data moves from raw sources to meaningful insights.
+</details>🚀 PROJECT SHOWCASE
+Select a project panel to expand its overview, technology stack and key work.
+<table>
+<tr>
+<td width="50%" valign="top">🔎 PROJECT 01
+Crime Pattern Analytics & Hotspot Explorer
 
-- 🎓 PG-DBDA – C-DAC Kharghar
-- 💻 B.E. in Computer Science
-- ⚙️ Knowledge of Hadoop, PySpark and Apache Kafka
-- ☁️ Familiar with AWS and Cloud Computing
-- 🗄️ Working with SQL and NoSQL databases
-- 🚀 Building practical projects in analytics and data management
+Crime data processing, trend detection and hotspot analysis.
 
----
+</td>
+<td width="50%" valign="top">🥗 PROJECT 02
+FreshAlert – Food Expiry Management System
 
-## 🧭 Explore My Work
+A web application to manage food items and monitor expiry status.
 
-| Area               | What you'll find                              |
-| ------------------ | --------------------------------------------- |
-| 🏥 FreshAlert      | Food expiry management application            |
-| 🔎 Crime Analytics | Crime data processing and hotspot analysis    |
-| 💳 Lending Risk    | Loan default analysis and statistical testing |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">💳 PROJECT 03
+Consumer Lending Risk Analytics
 
-\<p align="center">
-&#x20; \<a href="#-featured-projects">Explore Projects ↓\</a> \&nbsp; · \&nbsp;
-&#x20; \<a href="#-technical-toolkit">Technical Skills ↓\</a> \&nbsp; · \&nbsp;
-&#x20; \<a href="#-education">Education ↓\</a>
-\</p>
+Consumer lending analysis using EDA and statistical hypothesis testing.
 
----
+</td>
+<td width="50%" valign="top">🧩 PROJECT INTEREST
+Data Engineering & Analytics
 
-## 🛠️ Technical Toolkit
+Building practical understanding of data processing, storage and analysis through projects.
+</td>
+</tr>
+</table><details>
+<summary>🔎 <b>PROJECT 01 — Crime Pattern Analytics & Hotspot Explorer</b></summary>
+Overview: A data-driven platform for crime data processing, trend detection and hotspot analysis.
 
-**Programming**
+Technology stack: Python · Pandas · PySpark · SQL · MongoDB · Streamlit
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" />
-\</p>
-
-**Big Data Technologies**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black](https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge\&logo=apachehadoop\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge\&logo=apachekafka\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PySpark-](https://img.shields.io/badge/PySpark-) E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-\</p>
-
-**Databases**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />
-\</p>
-
-**Cloud & Development**
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
-
----
-
-## 🚀 Featured Projects
-
-Explore the repositories below. Each project section can be expanded to see its purpose, technologies and repository link.
-
-\<details>
-\<summary>\<b>🔎 01 — Crime Pattern Analytics & Hotspot Explorer\</b>\</summary>
-
-\<br>
-
-**A data-driven platform for crime data processing, trend detection, and hotspot analysis.**
-
-**Technologies:** Python · Pandas · PySpark · SQL · MongoDB · Streamlit
-
-**Project highlights:**
-
+Key work
 - Crime data processing and preparation.
 - Analysis of crime patterns across areas and time periods.
-- Use of SQL and NoSQL databases for data storage.
+- SQL and NoSQL database integration.
 - PySpark-based data processing.
 - Streamlit dashboard for exploring incident patterns.
+View CrimePatternAnalytics on GitHub
+</details><details>
+<summary>🥗 <b>PROJECT 02 — FreshAlert: Food Expiry Management System</b></summary>
+Overview: A web application designed to manage food items and monitor their expiry status.
 
-**Repository:** [CrimePatternAnalytics](https://github.com/rishika-deshmukh08/CrimePatternAnalytics)
+Technology stack: Python · Flask · MySQL · HTML · CSS
 
-\</details>
-
-\<details>
-\<summary>\<b>🥗 02 — FreshAlert: Food Expiry Management System\</b>\</summary>
-
-\<br>
-
-**A web-based application developed to manage food items and monitor their expiry status.**
-
-**Technologies:** Python · Flask · MySQL · HTML · CSS
-
-**Project highlights:**
-
+Key work
 - Food item management.
 - User authentication.
 - Add, update, search and delete operations.
 - MySQL database integration.
 - Expiry status classification: Expired, Expiring Soon and Safe.
+View FreshAlert on GitHub
+</details><details>
+<summary>💳 <b>PROJECT 03 — Consumer Lending Risk Analytics</b></summary>
+Overview: Consumer Lending Risk Analysis using EDA and Statistical Hypothesis Testing to identify loan default patterns and assess borrower risk factors.
 
-**Repository:** [FreshAlert](https://github.com/rishika-deshmukh08/FreshAlert)
-
-\</details>
-
-\<details>
-\<summary>\<b>💳 03 — Consumer Lending Risk Analytics\</b>\</summary>
-
-\<br>
-
-**Consumer Lending Risk Analysis using EDA and Statistical Hypothesis Testing to identify loan default patterns and assess borrower risk factors.**
-
-**Project focus:**
-
+Project focus
 - Consumer lending data analysis.
 - Exploratory Data Analysis.
 - Statistical Hypothesis Testing.
 - Investigation of loan default patterns.
 - Analysis of borrower risk factors.
-
-**Repository:** [Consumer-Lending-Risk-Analytics](https://github.com/rishika-deshmukh08/Consumer-Lending-Risk-Analytics)
-
-\</details>
-
----
-
-## 🔄 Data Engineering & Analytics Workflow
-
-The following diagram represents the broad stages of a data workflow and the technologies I have studied. It is a conceptual overview, not a claim that every technology is integrated into one project.
-
+View Consumer-Lending-Risk-Analytics on GitHub
+</details>🔄 DATA WORKFLOW
+An interactive-rendered Mermaid diagram showing a typical data flow and where selected technologies fit conceptually.
 ```mermaid
 flowchart LR
-    A["Data Sources"] --> B["Data Ingestion"]
-    B --> C["Data Processing"]
-    C --> D["Data Storage"]
-    D --> E["Analytics & Insights"]
+    A["DATA SOURCES"] --> B["INGESTION"]
+    B --> C["PROCESSING"]
+    C --> D["STORAGE"]
+    D --> E["ANALYTICS"]
 
-    B --- K["Apache Kafka"]
-    C --- S["PySpark / Hadoop"]
-    D --- DB["MySQL / MongoDB"]
-    E --- P["Python"]
+    B -.-> K["Apache Kafka"]
+    C -.-> S["Hadoop / PySpark"]
+    D -.-> DB["MySQL / MongoDB"]
+    E -.-> P["Python"]
+
+    classDef source fill:#172554,stroke:#60A5FA,color:#fff
+    classDef process fill:#164E63,stroke:#22D3EE,color:#fff
+    classDef store fill:#3F2B63,stroke:#C4B5FD,color:#fff
+    classDef output fill:#14532D,stroke:#4ADE80,color:#fff
+
+    class A source
+    class B,C process
+    class D store
+    class E output
 ```
-
----
-
-## 🎓 Education
-
-**PG-DBDA**
-C-DAC, Kharghar | 2026 – Present
-
-**Bachelor of Engineering – Computer Science**
-Sipna College of Engineering & Technology | 2022 – 2026
-CGPA: 8.32/10
-
----
-
-## 🌱 Activities & Involvement
-
+<sub>Conceptual workflow for learning and portfolio presentation; it does not imply every tool is integrated into one completed project.</sub>
+🎓 EDUCATION
+Qualification	Institution	Year
+PG-DBDA	C-DAC, Kharghar	2026 – Present
+B.E. Computer Science · CGPA 8.32/10	Sipna College of Engineering & Technology	2022 – 2026
+🌱 ACTIVITIES & INVOLVEMENT
 - Executive Member – Sipna Nature Club
-- Participant in Ecothon, a national-level technical fest
-- Involvement in the Vruksha Sanjeevani tree distribution initiative
+- Participant – Ecothon, a national-level technical fest
+- Vruksha Sanjeevani tree distribution initiative
+<div align="center">🤝 LET'S CONNECT
 
----
 
-## 🤝 Let's Connect
-
-\<p align="center">   \<a href="[https://github.com/rishika-deshmukh08](https://github.com/rishika-deshmukh08)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:rishikadeshmukh2708\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
-\<p align="center">   \<b>LEARN · BUILD · PROCESS · INNOVATE\</b> \</p>
-
+LEARN · BUILD · PROCESS · INNOVATE
+</div>
